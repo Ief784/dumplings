@@ -17,7 +17,7 @@ kbd,
 samp {
     font-family: ui-monospace, "Consolas", "SF Mono", Menlo, Monaco, "Cascadia Mono", "Segoe UI Mono", "Roboto Mono", monospace;
     background-color: #edeef0;
-    border-radius: 10%;
+    border-radius: 4px;
     margin: 0 0.2em;
 }
 a {
@@ -30,4 +30,16 @@ table {
 th, td {
     border: 1px solid #ccc;
     padding: 8px;
+}
+.back-to-top {
+    position: fixed;
+    right: 1.5rem;
+    bottom: 1.5rem;
+}
+.back-to-top img {
+    display: block;
+}
+.back-to-top:hover,
+.back-to-top:focus-visible {
+    transform: translateY(-2px);
 }

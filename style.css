@@ -47,3 +47,10 @@ th, td {
 .back-to-top:focus-visible {
     transform: translateY(-2px);
 }
+footer {
+    text-align: center;
+    padding: 7em 0 4em;
+    color: #595959;
+    font-size: 12px;
+    line-height: 20px;
+}

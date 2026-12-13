@@ -24,6 +24,10 @@ a {
     color: #0054dd;
     text-decoration: none;
 }
+a:hover,
+a:focus-visible {
+    text-decoration: underline;
+}
 table {
     border-collapse: collapse; /* 合并边框 */
 }

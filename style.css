@@ -23,3 +23,10 @@ a {
     color: #0054dd;
     text-decoration: none;
 }
+table {
+    border-collapse: collapse; /* 合并边框 */
+}
+th, td {
+    border: 1px solid #ccc;
+    padding: 8px;
+}

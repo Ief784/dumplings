@@ -6,7 +6,6 @@
     <meta name="referer" content="strict-origin-when-cross-origin">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>关于饺子服务器内的各种问题[进阶]</title>
-    <base target="_blank">
     <link rel="stylesheet" href="style.css">
     <script src="script.js" defer></script>
   </head>
@@ -34,18 +33,17 @@
             <li><a href="#fly指令">fly指令</a></li>
           </ol>
         </li>
-        <li><a href="#qa">新手常见问题</a></li>
+        <li><a href="#faq">新手常见问题</a></li>
       </ol>
       <blockquote><i>在阅读以下内容之前，请确保您拥有基础电脑技术，例如学会查阅Github，解压缩文件，在百度里找到官方链接等</i></blockquote>
-      <noscript>注：禁用JS的话目录转跳会有异常</noscript>
     </header>
     <main>
       <h2 id="概况">服务器基本概况简介</h2>
       <ul>
         <li>本服务器主要类型为Fabric模组服，生存养老，允许生存，建筑，红石生电，PVP</li>
-        <li>服务器种子码为：<code>5137322700759458547</code>，可以用<a href="https://www.chunkbase.com">Chunk Base</a>的<a href="https://www.chunkbase.com/apps/seed-map">Seed Map</a>查询你想要的地形</li>
-        <li>游戏版本为<a href="https://zh.minecraft.wiki/w/Java%E7%89%881.21.11">1.21.11</a></li>
-        <li>模组加载器为<a href="https://fabricmc.net">Fabric</a></li>
+        <li>服务器种子码为：<code>5137322700759458547</code>，可以用<a href="https://www.chunkbase.com" target="_blank">Chunk Base</a>的<a href="https://www.chunkbase.com/apps/seed-map" target="_blank">Seed Map</a>查询你想要的地形</li>
+        <li>游戏版本为<a href="https://zh.minecraft.wiki/w/Java%E7%89%881.21.11" target="_blank">1.21.11</a></li>
+        <li>模组加载器为<a href="https://fabricmc.net" target="_blank">Fabric</a></li>
         <li>游戏内有许多建筑，允许打卡拍照，如果有建筑改动的建议请联系建筑人，请勿擅自修改</li>
       </ul>
       <h2 id="事项">服务器的禁止/注意事项</h2>
@@ -76,154 +74,102 @@
       </ul>
       <h2 id="进入">如何进入服务器</h2>
       <p>在启动游戏后，点击多人游戏，然后点击添加服务器，第一栏服务器名称可改可不改，第二栏服务器IP：<code>43.248.3.136:11451</code></p>
-      <p>在添加好服务器后，进入服务器可能会出现以下问题，解决方法见问题的下方（<b>点击展开</b>）：</p>
-      <ul>
-        <li><details>
-          <summary>服务器未开启（无法连接至服务器）</summary>
-          请联系服主
-        </details></li>
-        <li><details>
-          <summary>您不在白名单内（<samp>You are not whitelisted on this server</samp>）</summary>
-          请联系有白名单权限的管理员，将您的游戏ID添加到游戏白名单内（服主zkims，binsir，白瑶，Rainboism）
-        </details></li>
-        <li><details>
-          <summary>错误的密码</summary>
-          请再次进入服务器，输入正确的密码
-        </details></li>
-        <li><details>
-          <summary>无法连接至服务器（<samp>Connection refused:getsockopt</samp>）</summary>
-          服务器IP输错了，重新检查您输入服务器IP是否为正确IP
-        </details></li>
-        <li><details>
-          <summary>客户端和服务器上安装的模组不一致</summary>
-          按照提示安装相应的模组
-        </details></li>
-      </ul>
+      <p>在添加好服务器后，进入服务器可能会出现以下问题，解决方法见问题的下方：</p>
+      <table>
+        <caption>服务器进入问题与解决方法</caption>
+        <thead>
+          <tr><th>问题</th><th>解决方法</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>服务器未开启（无法连接至服务器）</td><td>请联系服主</td></tr>
+          <tr><td>您不在白名单内（<samp>You are not whitelisted on this server</samp>）</td><td>请联系有白名单权限的管理员</td></tr>
+          <tr><td>错误的密码</td><td>请再次进入服务器，输入正确的密码</td></tr>
+          <tr><td>无法连接至服务器（<samp>Connection refused:getsockopt</samp>）</td><td>服务器IP输错了，重新检查您输入服务器IP是否为正确IP</td></tr>
+          <tr><td>客户端和服务器上安装的模组不一致</td><td>按照提示安装相应的模组</td></tr>
+        </tbody>
+      </table>
       <h2 id="指令">服务器常用指令</h2>
       <h3 id="登录指令">登陆用指令</h3>
-      <ul>
-        <li>
-          <pre><code>/register 密码 确认密码</code></pre>
-          使用当前ID和密码注册
-        </li>
-        <li>
-          <pre><code>/l 密码</code></pre>
-          登录，服务器有免密登录，登录一次后在一台电脑上一段时间内不需要重新登录
-        </li>
-      </ul>
+      <table>
+        <caption>登录用指令</caption>
+        <thead>
+          <tr><th>指令</th><th>说明</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><pre><code>/register 密码 确认密码</code></pre></td><td>使用当前ID和密码注册</td></tr>
+          <tr><td><pre><code>/l 密码</code></pre></td><td>登录，服务器有免密登录，登录一次后在一台电脑上一段时间内不需要重新登录</td></tr>
+        </tbody>
+      </table>
       <h3 id="warp指令">warp指令</h3>
-      <ul>
-        <li>
-          <pre><code>/warp list</code></pre>
-          查看所有公共传送点
-        </li>
-        <li>
-          <pre><code>/warp set 传送点名称</code></pre>
-          在该位置设置公共传送点
-        </li>
-        <li>
-          <pre><code>/warp delete 传送点名称</code></pre>
-          删除该公共传送点
-        </li>
-        <li>
-          <pre><code>/warp tp 传送点名称</code></pre>
-          传送到指定公共传送点
-        </li>
-      </ul>
+      <table>
+        <caption>warp指令</caption>
+        <thead>
+          <tr><th>指令</th><th>说明</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><pre><code>/warp list</code></pre></td><td>查看所有公共传送点</td></tr>
+          <tr><td><pre><code>/warp set 传送点名称</code></pre></td><td>在该位置设置公共传送点</td></tr>
+          <tr><td><pre><code>/warp delete 传送点名称</code></pre></td><td>删除该公共传送点</td></tr>
+          <tr><td><pre><code>/warp tp 传送点名称</code></pre></td><td>传送到指定公共传送点</td></tr>
+        </tbody>
+      </table>
       <h3 id="home指令">home指令</h3>
-      <ul>
-        <li>
-          <pre><code>/home list</code></pre>
-          查看自己所有设置的家
-        </li>
-        <li>
-          <pre><code>/home set 家名称</code></pre>
-          在您所处的位置位置设置家
-        </li>
-        <li>
-          <pre><code>/home delete 家名称</code></pre>
-          删除指定的家
-        </li>
-        <li>
-          <pre><code>/home tp 家名称</code></pre>
-          传送到指定的家
-        </li>
-      </ul>
+      <table>
+        <caption>home指令</caption>
+        <thead>
+          <tr><th>指令</th><th>说明</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><pre><code>/home list</code></pre></td><td>查看自己所有设置的家</td></tr>
+          <tr><td><pre><code>/home set 家名称</code></pre></td><td>在您所处的位置位置设置家</td></tr>
+          <tr><td><pre><code>/home delete 家名称</code></pre></td><td>删除指定的家</td></tr>
+          <tr><td><pre><code>/home tp 家名称</code></pre></td><td>传送到指定的家</td></tr>
+        </tbody>
+      </table>
       <h3 id="bal指令">bal指令</h3>
-      <ul>
-        <li>
-          <pre><code>/bal (ID)</code></pre>
-          查看该玩家的金币数量，若未指定玩家默认查自己的
-        </li>
-      </ul>
+      <table>
+        <caption>bal指令</caption>
+        <thead>
+          <tr><th>指令</th><th>说明</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><pre><code>/bal (ID)</code></pre></td><td>查看该玩家的金币数量，若未指定玩家默认查自己的</td></tr>
+        </tbody>
+      </table>
       <h3 id="fly指令">fly指令</h3>
-      <ul>
-        <li>
-          <pre><code>/fly (ID) (true/false)</code></pre>
-          开启/关闭飞行（一般来讲仅需<code>/fly</code>）
-        </li>
-      </ul>
-      <h2 id="qa">新手常见问题</h2>
+      <table>
+        <caption>fly指令</caption>
+        <thead>
+          <tr><th>指令</th><th>说明</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><pre><code>/fly (ID) (true/false)</code></pre></td><td>开启/关闭飞行（一般来讲仅需<code>/fly</code>）</td></tr>
+        </tbody>
+      </table>
+      <h2 id="faq">新手常见问题</h2>
       <blockquote>若您认真阅读了上述内容并付诸实践，恭喜您，水平可以与多数玩家协作，以下内容可能会对您的游玩有所帮助</blockquote>
-      <p>注：还是点击展开</p>
-      <ul>
-        <li><details>
-          <summary>问：游戏版本是什么？我能用26.2吗？基岩版能进服务器吗？</summary>
-          答：游戏版本为1.21.11，游戏版本低于1.21.11会导致游戏有大量物品无法正常显示，仅支持Java版
-        </details></li>
-        <li><details>
-          <summary>问：离线能不能进服务器？</summary>
-          答：支持正版，离线以及第三方服务器登录，但尽量使用皮肤站登录
-        </details></li>
-        <li><details>
-          <summary>问：我用Forge或其他模组加载器可以吗？</summary>
-          答：仅支持Fabric
-        </details></li>
-        <li><details>
-          <summary>问：我能加模组吗？</summary>
-          答：凡是未添加新物品的模组/辅助模组，服务器都兼容
-        </details></li>
-        <li><details>
-          <summary>问：明明我是littleskin登录，为什么我进入服务器后我的皮肤没有显示？</summary>
-          答：请添加<a href="https://www.mcmod.cn/class/883.html">万用皮肤补丁模组（CustomSkinLoader）</a>
-        </details></li>
-        <li><details>
-          <summary>问：服务器IP多少？</summary>
-          答：<code>43.248.3.136:11451</code>
-        </details></li>
-        <li><details>
-          <summary>问：服务器有传送点吗？</summary>
-          答：具体传送点见QQ群公告
-        </details></li>
-        <li><details>
-          <summary>问：既然是模组服那模组有哪些？</summary>
-          答：群文件中的客户端中有辅助自制的整合包，也有模组列表，愿意自己折腾的可以自己调配
-        </details></li>
-        <li><details>
-          <summary>问：FCL能进吗？</summary>
-          答：若能装上模组列表里的模组应该能进，搜不到可以求助群友
-        </details></li>
-        <li><details>
-          <summary>问：服务器有没有<code>/rtp</code>？</summary>
-          答：目前没有
-        </details></li>
-        <li><details>
-          <summary>问：在服务器该怎么获得金币(经济系统货币)？</summary>
-          答：前往玩家商店出售或击杀生物，目前主城没有收购点
-        </details></li>
-        <li><details>
-          <summary>问：投影mod该怎么使用？</summary>
-          答：默认<kbd>M</kbd>键打开菜单，在官方客户端里<kbd>M</kbd>键会被世界地图覆盖，需要在按键控制中手动修改；把你的投影文件放到schematics文件夹内，然后点击加载原理图，选中对应的投影文件后即可加载，可以使用木棍调整投影位置，需要先手木棍然后用<kbd>Ctrl</kbd>+<kbd>滚轮</kbd>把模式调到2，这时点击地面可以移动投影，更详细的教程可以前往B站寻找
-        </details></li>
-        <li><details>
-          <summary>问：为什么我用传送命令一直传送不了？</summary>
-          答：可能有以下原因：传送倒计时期间受到伤害，传送倒计时未结束时使用新的传送命令，未知错误，服务器变成土豆了
-        </details></li>
-        <li><details>
-          <summary>问：这份Q&amp;A是服务器官方的吗？</summary>
-          答：这份Q&amp;A是玩家自己总结的，扩展了一些内容，有需要可以前往群文件寻找官方版本
-        </details></li>
-      </ul>
+      <table>
+        <caption>新手常见问题与解决方法</caption>
+        <thead>
+          <tr><th>问题</th><th>解决方法</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>服务器版本是什么？我能用26.2吗？基岩版能进服务器吗？</td><td>游戏版本为1.21.11，游戏版本低于1.21.11会导致游戏有大量物品无法正常显示，仅支持Java版</td></tr>
+          <tr><td>离线能不能进服务器？</td><td>支持正版，离线以及第三方服务器登录，但尽量使用皮肤站登录</td></tr>
+          <tr><td>我用Forge或其他模组加载器可以吗？</td><td>仅支持Fabric</td></tr>
+          <tr><td>我能加模组吗？</td><td>凡是未添加新物品的模组/辅助模组，服务器都兼容</td></tr>
+          <tr><td>明明我是littleskin登录，为什么我进入服务器后我的皮肤没有显示？</td><td>请添加<a href="https://www.mcmod.cn/class/883.html" target="_blank">万用皮肤补丁模组（CustomSkinLoader）</a></td></tr>
+          <tr><td>服务器IP多少？</td><td><code>43.248.3.136:11451</code></td></tr>
+          <tr><td>服务器有传送点吗？</td><td>具体传送点见QQ群公告</td></tr>
+          <tr><td>既然是模组服那模组有哪些？</td><td>群文件中的客户端中有辅助自制的整合包，也有模组列表，愿意自己折腾的可以自己调配</td></tr>
+          <tr><td>FCL能进吗？</td><td>若能装上模组列表里的模组应该能进，搜不到可以求助群友</td></tr>
+          <tr><td>服务器有没有<code>/rtp</code>？</td><td>目前没有</td></tr>
+          <tr><td>在服务器该怎么获得金币(经济系统货币)？</td><td>前往玩家商店出售或击杀生物，目前主城没有收购点</td></tr>
+          <tr><td>投影mod该怎么使用？</td><td>默认<kbd>M</kbd>键打开菜单，在官方客户端里<kbd>M</kbd>键会被世界地图覆盖，需要在按键控制中手动修改<br>把你的投影文件放到schematics文件夹内，然后点击加载原理图，选中对应的投影文件后即可加载<br>可以使用木棍调整投影位置，需要先手木棍然后用<kbd>Ctrl</kbd>+<kbd>滚轮</kbd>把模式调到2，这时点击地面可以移动投影<br>更详细的教程可以前往<a href="https://www.bilibili.com/" target="_blank">B站寻找</a></td></tr>
+          <tr><td>为什么我用传送命令一直传送不了？</td><td>可能有以下原因：<ul><li>传送倒计时期间受到伤害</li><li>传送倒计时未结束时使用新的传送命令</li><li>未知错误</li><li>服务器变成土豆了</li></ul></td></tr>
+          <tr><td>这份Q&amp;A是服务器官方的吗？</td><td>这份Q&amp;A是玩家自己总结的，扩展了一些内容，有需要可以前往群文件寻找官方版本</td></tr>
+        </tbody>
+      </table>
     </main>
   </body>
 </html>

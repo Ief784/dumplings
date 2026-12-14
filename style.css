@@ -30,10 +30,14 @@ a:focus-visible {
 }
 table {
     border-collapse: collapse; /* 合并边框 */
+    margin: 1em 0;
 }
 th, td {
     border: 1px solid #ccc;
     padding: 8px;
+}
+caption {
+    font-weight: bold;
 }
 .back-to-top {
     position: fixed;

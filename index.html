@@ -2,7 +2,7 @@
 <html lang="zh-CN">
   <head>
     <meta charset="utf-8">
-    <meta http-equiv="Content-Security-Policy" content="img-src 'self'; style-src 'self'; default-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests; require-trusted-types-for 'script'; trusted-types 'none';">
+    <meta http-equiv="Content-Security-Policy" content="frame-src 'self' https://player.bilibili.com; img-src 'self'; style-src 'self'; default-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests; require-trusted-types-for 'script'; trusted-types 'none';">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>关于饺子服务器内的各种问题[进阶]</title>
     <link rel="icon" href="favicon.webp">
@@ -34,6 +34,13 @@
         </li>
         <li><a href="#faq">新手常见问题</a></li>
       </ol>
+      <iframe
+        src="https://player.bilibili.com/player.html?isOutside=true&aid=117654773829964&bvid=BV1CryYzbEfB&cid=43801053409&p=1"
+        sandbox="allow-scripts allow-presentation allow-popups allow-same-origin"
+        loading="lazy"
+        title="B站宣传视频"
+      ></iframe>
+      <noscript><p><a href="http://www.bilibili.com/video/BV1CryYzbEfB/">我们的宣传视频</a></p></noscript>
       <blockquote><em>在阅读以下内容之前，请确保您拥有基础电脑技术，例如学会查阅Github，解压缩文件，在百度里找到官方链接等</em></blockquote>
     </header>
     <hr>

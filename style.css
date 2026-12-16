@@ -58,3 +58,8 @@ footer {
     font-size: 12px;
     line-height: 20px;
 }
+iframe {
+    width: min(75vw, 560px);
+    height: calc(min(75vw, 560px) * 9 / 16);
+    display: block;
+}

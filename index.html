@@ -5,11 +5,7 @@
     <!-- Safari莫名其妙要放行 https://www.bilibili.com 才能加载出来播放器 -->
     <meta
       http-equiv="Content-Security-Policy"
-      content="frame-src https://player.bilibili.com https://www.bilibili.com;
-        img-src 'self'; style-src 'self'; default-src 'none'; base-uri 'none'; form-action 'none';
-        upgrade-insecure-requests;
-        require-trusted-types-for 'script'; trusted-types 'none';
-      "
+      content="frame-src https://player.bilibili.com https://www.bilibili.com; img-src 'self'; style-src 'self'; default-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests; require-trusted-types-for 'script'; trusted-types 'none';"
     >
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>关于饺子服务器内的各种问题[进阶]</title>
@@ -19,29 +15,31 @@
   <body>
     <header>
       <h1>关于饺子服务器内的各种问题[进阶]</h1>
-      <h2>目录</h2>
-      <ol>
-        <li><a href="#概况">服务器概况</a></li>
-        <li>
-          <a href="#事项">服务器的禁止/注意事项</a>
-          <ol>
-            <li><a href="#禁止">禁止事项</a></li>
-            <li><a href="#注意">注意事项</a></li>
-          </ol>
-        </li>
-        <li><a href="#进入">如何进入服务器</a></li>
-        <li>
-          <a href="#指令">服务器常用指令</a>
-          <ol>
-            <li><a href="#登录指令">登录用指令</a></li>
-            <li><a href="#warp指令">warp指令</a></li>
-            <li><a href="#home指令">home指令</a></li>
-            <li><a href="#bal指令">bal指令</a></li>
-            <li><a href="#fly指令">fly指令</a></li>
-          </ol>
-        </li>
-        <li><a href="#faq">新手常见问题</a></li>
-      </ol>
+      <nav aria-label="目录">
+        <h2>目录</h2>
+        <ol>
+          <li><a href="#概况">服务器概况</a></li>
+          <li>
+            <a href="#事项">服务器的禁止/注意事项</a>
+            <ol>
+              <li><a href="#禁止">禁止事项</a></li>
+              <li><a href="#注意">注意事项</a></li>
+            </ol>
+          </li>
+          <li><a href="#进入">如何进入服务器</a></li>
+          <li>
+            <a href="#指令">服务器常用指令</a>
+            <ol>
+              <li><a href="#登录指令">登录用指令</a></li>
+              <li><a href="#warp指令">warp指令</a></li>
+              <li><a href="#home指令">home指令</a></li>
+              <li><a href="#bal指令">bal指令</a></li>
+              <li><a href="#fly指令">fly指令</a></li>
+            </ol>
+          </li>
+          <li><a href="#faq">新手常见问题</a></li>
+        </ol>
+      </nav>
       <iframe
         src="https://player.bilibili.com/player.html?isOutside=true&aid=117654773829964&bvid=BV1CryYzbEfB&cid=43801053409&p=1"
         sandbox="allow-scripts allow-presentation allow-popups allow-same-origin"

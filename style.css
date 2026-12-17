@@ -59,7 +59,8 @@ footer {
     line-height: 20px;
 }
 iframe {
-    width: min(75vw, 560px);
-    height: calc(min(75vw, 560px) * 9 / 16);
+    --w: min(75vw, 560px);
+    width: var(--w);
+    height: calc(var(--w) * 9 / 16);
     display: block;
 }

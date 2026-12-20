@@ -5,6 +5,12 @@ html {
 body {
     margin: 1em;
 }
+h2 {
+    position: sticky;
+    top: 0;
+    background-color: white;
+
+}
 blockquote {
     color: gray;
     border-left-color: #c2c6cf;

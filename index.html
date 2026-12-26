@@ -5,13 +5,14 @@
     <!-- Safari莫名其妙要放行 https://www.bilibili.com 才能加载出来播放器 -->
     <meta
       http-equiv="Content-Security-Policy"
-      content="frame-src https://player.bilibili.com https://www.bilibili.com; img-src 'self'; style-src 'self'; default-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests; require-trusted-types-for 'script'; trusted-types 'none';"
+      content="frame-src https://player.bilibili.com https://www.bilibili.com; img-src 'self'; style-src 'self'; script-src 'self'; default-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests; require-trusted-types-for 'script'; trusted-types 'none';"
     >
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>关于饺子服务器内的各种问题[进阶]</title>
     <link rel="icon" href="favicon.webp">
     <link rel="stylesheet" href="style.css">
     <noscript><link rel="stylesheet" href="no-script.css"></noscript>
+    <script defer src="script.js"></script>
   </head>
   <body>
     <header>

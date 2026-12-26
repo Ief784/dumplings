@@ -5,9 +5,9 @@ const backToTop = document.getElementsByClassName("back-to-top")[0];
 
 function toggle() {
     if (window.scrollY > 20) {
-        backToTop.classList.add('visible');
+        backToTop.classList.remove("hidden-by-scroll");
     } else {
-        backToTop.classList.remove('visible');
+        backToTop.classList.add("hidden-by-scroll");
     }
 }
 

@@ -77,3 +77,8 @@ iframe {
     aspect-ratio: 16 / 9;
     display: block;
 }
+@media (scripting: none) {
+    .no-script-hide {
+        display: none;
+    }
+}

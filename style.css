@@ -77,6 +77,12 @@ iframe {
     aspect-ratio: 16 / 9;
     display: block;
 }
+@media (scripting: enabled) {
+    .copyable {
+        cursor: copy;
+        border: 1px dashed #999;
+}
+}
 @media (scripting: none) {
     .no-script-hide {
         display: none;
